@@ -1,0 +1,22 @@
+<html>
+<style> 
+.container{
+display:flex;
+background-color:blue;
+justify-content: space-between;
+}
+.container div{
+background-color: lightgreen;
+margin:10px;
+padding:20px;
+font-size:24px;
+}
+</style>
+
+<body>
+<div class="container">
+<div>Item1</div>
+<div>Item2</div>
+<div>Item3</div>
+</body>
+</html>
